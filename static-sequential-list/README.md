@@ -1,55 +1,38 @@
 # Testes
 
-## `#tamanho`
+Os testes são compilados e executados via `make`. O `Makefile` descobre automaticamente os arquivos em `tests/lista/test_*.c`.
+
+## Rodar todos os testes
 ```bash
-gcc -o test_lista_tamanho tests/lista/test_tamanho.c lista.c unity/unity.c -I. -Iunity
-./test_lista_tamanho
+make test
 ```
 
-## `#esta_cheia`
+## Rodar apenas um teste
+Use `make test-<funcao>`:
+
 ```bash
-gcc -o test_lista_esta_cheia tests/lista/test_esta_cheia.c lista.c unity/unity.c -I. -Iunity
-./test_lista_esta_cheia
+make test-tamanho
+make test-esta_cheia
+make test-esta_vazia
+make test-inserir_fim
+make test-inserir_posicao
+make test-remover_posicao
+make test-remover_elemento
+make test-buscar
+make test-obter_elemento
 ```
 
-## `#esta_vazia`
+## Apenas compilar (sem executar)
 ```bash
-gcc -o test_lista_esta_vazia tests/lista/test_esta_vazia.c lista.c unity/unity.c -I. -Iunity
-./test_lista_esta_vazia
+make test_lista_buscar
 ```
 
-## `#inserir_fim`
+## Compilar o programa principal
 ```bash
-gcc -o test_lista_inserir_fim tests/lista/test_inserir_fim.c lista.c unity/unity.c -I. -Iunity
-./test_lista_inserir_fim
+make programa
 ```
 
-## `#inserir_posicao`
+## Limpar binários
 ```bash
-gcc -o test_lista_inserir_posicao tests/lista/test_inserir_posicao.c lista.c unity/unity.c -I. -Iunity
-./test_lista_inserir_posicao
-```
-
-## `#remover_posicao`
-```bash
-gcc -o test_lista_remover_posicao tests/lista/test_remover_posicao.c lista.c unity/unity.c -I. -Iunity
-./test_lista_remover_posicao
-```
-
-## `#remover_elemento`
-```bash
-gcc -o test_lista_remover_elemento tests/lista/test_remover_elemento.c lista.c unity/unity.c -I. -Iunity
-./test_lista_remover_elemento
-```
-
-## `#buscar`
-```bash
-gcc -o test_lista_buscar tests/lista/test_buscar.c lista.c unity/unity.c -I. -Iunity
-./test_lista_buscar
-```
-
-## `#obter_elemento`
-```bash
-gcc -o test_lista_obter_elemento tests/lista/test_obter_elemento.c lista.c unity/unity.c -I. -Iunity
-./test_lista_obter_elemento
+make clean
 ```
