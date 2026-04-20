@@ -23,3 +23,9 @@ gcc -o test_lista_esta_vazia tests/lista/test_esta_vazia.c lista.c unity/unity.c
 gcc -o test_lista_inserir_fim tests/lista/test_inserir_fim.c lista.c unity/unity.c -I. -Iunity
 ./test_lista_inserir_fim
 ```
+
+## `#inserir_posicao`
+```bash
+gcc -o test_lista_inserir_posicao tests/lista/test_inserir_posicao.c lista.c unity/unity.c -I. -Iunity
+./test_lista_inserir_posicao
+```

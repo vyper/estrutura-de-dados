@@ -33,3 +33,17 @@ int inserir_fim(Lista *l, elemento e)
 
     return pos;
 }
+
+int inserir_posicao(Lista *l, elemento e, int pos)
+{
+    if ((pos < 0) || (esta_cheia(l)) || (pos > l->quantidade))
+        return -1;
+
+    for (int i = l->quantidade; i > pos; i--)
+        l->itens[i] = l->itens[i-1];
+
+    l->itens[pos] = e;
+    l->quantidade++;
+
+    return pos;
+}
