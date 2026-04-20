@@ -11,3 +11,8 @@ int tamanho(Lista *l)
 {
     return l->quantidade;
 }
+
+int esta_cheia(Lista *l)
+{
+    return l->quantidade == MAX;
+}
