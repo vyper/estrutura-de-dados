@@ -11,3 +11,9 @@ gcc -o test_lista_tamanho tests/lista/test_tamanho.c lista.c unity/unity.c -I. -
 gcc -o test_lista_esta_cheia tests/lista/test_esta_cheia.c lista.c unity/unity.c -I. -Iunity
 ./test_lista_esta_cheia
 ```
+
+## `#esta_vazia`
+```bash
+gcc -o test_lista_esta_vazia tests/lista/test_esta_vazia.c lista.c unity/unity.c -I. -Iunity
+./test_lista_esta_vazia
+```

@@ -16,3 +16,8 @@ int esta_cheia(Lista *l)
 {
     return l->quantidade == MAX;
 }
+
+int esta_vazia(Lista *l)
+{
+    return l->quantidade == 0;
+}
