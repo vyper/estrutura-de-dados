@@ -92,3 +92,9 @@ int obter_elemento(Lista *l, int pos, elemento *e)
 
     return 1;
 }
+
+void imprimir(Lista *l)
+{
+    for (int i = 0; i < l->quantidade; i++)
+        printf("%d\t%d\n", i, l->itens[i]);
+}
