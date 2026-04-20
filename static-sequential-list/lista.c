@@ -60,3 +60,13 @@ int remover_posicao(Lista *l, int pos)
 
     return 1;
 }
+
+int remover_elemento(Lista *l, elemento e)
+{
+    int pos = buscar(l, e);
+
+    if (pos < 0)
+        return 0;
+
+    return remover_posicao(l, pos);
+}
