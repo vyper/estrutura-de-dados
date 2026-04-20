@@ -47,3 +47,16 @@ int inserir_posicao(Lista *l, elemento e, int pos)
 
     return pos;
 }
+
+int remover_posicao(Lista *l, int pos)
+{
+    if ((esta_vazia(l)) || (pos >= l->quantidade))
+        return 0;
+
+    for (int i = pos; i < l->quantidade - 1; i++)
+        l->itens[i] = l->itens[i+1];
+
+    l->quantidade--;
+
+    return 1;
+}

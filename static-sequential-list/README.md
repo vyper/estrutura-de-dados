@@ -29,3 +29,9 @@ gcc -o test_lista_inserir_fim tests/lista/test_inserir_fim.c lista.c unity/unity
 gcc -o test_lista_inserir_posicao tests/lista/test_inserir_posicao.c lista.c unity/unity.c -I. -Iunity
 ./test_lista_inserir_posicao
 ```
+
+## `#remover_posicao`
+```bash
+gcc -o test_lista_remover_posicao tests/lista/test_remover_posicao.c lista.c unity/unity.c -I. -Iunity
+./test_lista_remover_posicao
+```
