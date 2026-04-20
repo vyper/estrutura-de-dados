@@ -47,3 +47,9 @@ gcc -o test_lista_remover_elemento tests/lista/test_remover_elemento.c lista.c u
 gcc -o test_lista_buscar tests/lista/test_buscar.c lista.c unity/unity.c -I. -Iunity
 ./test_lista_buscar
 ```
+
+## `#obter_elemento`
+```bash
+gcc -o test_lista_obter_elemento tests/lista/test_obter_elemento.c lista.c unity/unity.c -I. -Iunity
+./test_lista_obter_elemento
+```

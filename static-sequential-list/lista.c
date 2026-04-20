@@ -82,3 +82,13 @@ int buscar(Lista *l, elemento e)
 
     return -1;
 }
+
+int obter_elemento(Lista *l, int pos, elemento *e)
+{
+    if ((esta_vazia(l)) || (pos < 0) || (pos >= l->quantidade))
+        return 0;
+
+    *e = l->itens[pos];
+
+    return 1;
+}
