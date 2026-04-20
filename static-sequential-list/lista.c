@@ -70,3 +70,15 @@ int remover_elemento(Lista *l, elemento e)
 
     return remover_posicao(l, pos);
 }
+
+int buscar(Lista *l, elemento e)
+{
+    if (esta_vazia(l))
+        return -1;
+
+    for (int i = 0; i < l->quantidade; i++)
+        if (l->itens[i] == e)
+            return i;
+
+    return -1;
+}
