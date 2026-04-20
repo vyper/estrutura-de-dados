@@ -1,0 +1,6 @@
+# ignore binaries
+test_*
+programa
+
+# skips test files
+!test_*.c
